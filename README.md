@@ -1,0 +1,57 @@
+<h1 align="center">Hi, I'm Nguyen Thanh Truong 👋</h1>
+<p align="center">
+<b>AI Engineer & Researcher in Robot Learning</b> · Vision-Language-Action (VLA) policies for manipulation · RL locomotion
+</p>
+<p align="center">
+<a href="https://linkedin.com/in/thtruong0410"><img src="https://img.shields.io/badge/LinkedIn-thtruong0410-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://manifoldvla.github.io/"><img src="https://img.shields.io/badge/Project-ManifoldVLA-222?logo=githubpages&logoColor=white" alt="ManifoldVLA"></a>
+<a href="https://arxiv.org/abs/2609.06256"><img src="https://img.shields.io/badge/arXiv-GloVLA-B31B1B?logo=arxiv&logoColor=white" alt="GloVLA"></a>
+<a href="https://arxiv.org/abs/2612.09378"><img src="https://img.shields.io/badge/arXiv-Robo3DSG-B31B1B?logo=arxiv&logoColor=white" alt="Robo3DSG"></a>
+</p>
+
+---
+
+### 🤖 About me
+
+- 🏢 **AI Engineer & AI Researcher @ VinRobotics** (Jun 2026 – now) — VLA manipulation research and robot-perception tooling.
+- 🦿 Previously **Reinforcement Learning Engineer @ VNX Robotics** (May 2025 – May 2026) — quadruped locomotion & fall recovery in IsaacLab, sim-to-real on a hopping leg via ROS2, SO-ARM100 pick-and-place.
+- 🎓 **BS in Computer Science**, University of Information Technology – VNU-HCMC (2022 – 2025).
+- 📝 Co-first author on **3 papers under review** (RA-L, ICRA 2027, CVPR 2027), validated on a real **UR10e**.
+- 🔭 Open to **research / engineering roles in robot learning**.
+
+### 📄 Research
+
+| Project | Venue | Highlights |
+| --- | --- | --- |
+| **GloVLA** — Let Geometry Move and Local VLA Interact · [arXiv](https://arxiv.org/abs/2609.06256) | RA-L (under review) · co-first | Geometric controller + local VLA policies. LIBERO-Challenge **20.9% → 88.5%** (GR00T N1.6); real UR10e **35.6% → 90.0%** with 53% less inference time |
+| **ManifoldVLA** — Planning Where to Begin via Learned Handoff Manifold · [Project page](https://manifoldvla.github.io/) | ICRA 2027 (under review) · co-first | Plug-and-play layer for frozen VLAs. LIBERO-Plus **77.9% → 92.2%** (GR00T N1.7); reversed LIBERO-Long++ **0% → 81.7%** (π0.5); real UR10e **64% → 86%** |
+| **Robo3DSG** — Benchmarking Spatial Understanding in VLA Models · [arXiv](https://arxiv.org/abs/2612.09378) | CVPR 2027 (under review) · co-first | 38k demos over 400 relation cells (Franka + GR1) with hierarchical 3D scene graphs |
+| Region-Aware Pose Modeling & Permutation Decoding for Sign Language Recognition · [Paper](https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Tran_Region-Aware_Pose_Modeling_and_Permutation_Decoding_for_Signer-Independent_Sign_Language_ICCVW_2025_paper.html) | ICCVW 2025 | 🥈 Top 2, ICCV 2025 MSLR Challenge (signer-independent) |
+| Generalizable SLR via Local Temporal Convolutions · [Paper](https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Tran_Generalizable_Sign_Language_Recognition_via_Local_Temporal_Convolutions_and_Region-Aware_ICCVW_2025_paper.html) | ICCVW 2025 | 🥉 Top 3/31, unseen-sentence track |
+| Durian Leaf Image Dataset of Common Diseases in Vietnam · [Paper](https://www.sciencedirect.com/science/article/pii/S2352340925005724) | Data in Brief 2025 · first author | 2,595 images, 5 classes; 96.45% accuracy with ensembles |
+
+### 🛠️ Projects
+
+- 🦾 **[Multi-Gait H1 Locomotion](https://github.com/thtruong0410/Multi-gait-H1-locomotion)** — command-conditioned RL controller for the Unitree H1 with a **10D command space** (velocity + gait/posture) and real-time walk ↔ jump switching, on Isaac Lab v2.1.
+- 🚪 **[IsaacLab Data Generation](https://github.com/thtruong0410/isaaclab_data_generation)** — IsaacLab workspace for door/drawer teleop demo collection and MimicGen HDF5 data generation.
+- 🏷️ **ALM** *(internal @ VinRobotics)* — self-hosted auto-label → review → train → evaluate platform for robot perception. SAM 3 auto-labelling **1.9× faster** (TensorRT FP16 on Triton); obstacle segmentation **0.951 mask mAP50**.
+- 🚗 **Ensemble Vehicle Detection** — YOLOv8 + YOLOv10 + Co-DETR weighted ensemble, 25k+ images. **Top 6/100+**, SoICT Hackathon 2024.
+- 🎬 **Multimodal Video Retrieval** — CLIP + FAISS search with Vietnamese OCR (DBNet + VietOCR), YOLOv8 and Whisper ([AIC backend](https://github.com/thtruong0410/AIC_Backend)).
+
+### 🧰 Tech stack
+
+**Robot learning:** GR00T N1.6/N1.7 · π0/π0.5 · OpenVLA-OFT · PPO · sim-to-real<br>
+**Robotics & sim:** IsaacLab · IsaacSim · LIBERO · cuRobo · GraspGen · ROS2 · UR10e<br>
+**Vision:** SAM 3 · YOLO · DETR · CLIP · ViT · Swin · MediaPipe · 3D scene graphs<br>
+**Optimization & MLOps:** ONNX · TensorRT · Triton · FastAPI · PostgreSQL · React · Docker
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white">
+<img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white">
+<img src="https://img.shields.io/badge/NVIDIA-TensorRT%20%7C%20Triton%20%7C%20Isaac-76B900?logo=nvidia&logoColor=white">
+<img src="https://img.shields.io/badge/ROS2-22314E?logo=ros&logoColor=white">
+<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
+<img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
+</p>
