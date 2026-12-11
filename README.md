@@ -32,21 +32,11 @@
 
 ### 🛠️ Projects
 
-<p align="center">
-<a href="https://manifoldvla.github.io/"><img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=manifoldvla&repo=manifoldvla.github.io&theme=synthwave" /></a>
-<a href="https://github.com/Eric-nguyen1402/glovla.github.io"><img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Eric-nguyen1402&repo=glovla.github.io&theme=radical" /></a>
-<a href="https://github.com/thtruong0410/Multi-gait-H1-locomotion"><img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=thtruong0410&repo=Multi-gait-H1-locomotion&theme=tokyonight" /></a>
-<a href="https://github.com/thtruong0410/isaaclab_data_generation"><img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=thtruong0410&repo=isaaclab_data_generation&theme=dracula" /></a>
-<a href="https://github.com/thtruong0410/AIC_Backend"><img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=thtruong0410&repo=AIC_Backend&theme=gruvbox" /></a>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/ALM-Auto--label%20%E2%86%92%20Train%20Platform%20%C2%B7%20SAM%203%201.9%C3%97%20faster-8A2BE2?style=for-the-badge&logo=nvidia&logoColor=white" /><br>
-<a href="https://openaccess.thecvf.com/content/ICCV2025W/MSLR/html/Tran_Region-Aware_Pose_Modeling_and_Permutation_Decoding_for_Signer-Independent_Sign_Language_ICCVW_2025_paper.html"><img src="https://img.shields.io/badge/Sign%20Language%20Recognition-ICCV%202025%20MSLR%20%C2%B7%20Top%202-FF8C00?style=for-the-badge&logo=pytorch&logoColor=white" /></a><br>
-<img src="https://img.shields.io/badge/Ensemble%20Vehicle%20Detection-SoICT%20Hackathon%202024%20%C2%B7%20Top%206-00B894?style=for-the-badge&logo=yolo&logoColor=white" /><br>
-<a href="https://github.com/thtruong0410/AIC_Backend"><img src="https://img.shields.io/badge/Multimodal%20Video%20Retrieval-CLIP%20%2B%20FAISS%20%2B%20Whisper-0984E3?style=for-the-badge&logo=openai&logoColor=white" /></a><br>
-<a href="https://www.sciencedirect.com/science/article/pii/S2352340925005724"><img src="https://img.shields.io/badge/Durian%20Leaf%20Disease%20Dataset-Data%20in%20Brief%202025%20%C2%B7%2096.45%25%20acc-E84393?style=for-the-badge&logo=elsevier&logoColor=white" /></a>
-</p>
+- 🦾 **[Multi-Gait H1 Locomotion](https://github.com/thtruong0410/Multi-gait-H1-locomotion)** — command-conditioned RL controller for the Unitree H1 with a **10D command space** (velocity + gait/posture) and real-time walk ↔ jump switching, on Isaac Lab v2.1.
+- 🚪 **[IsaacLab Data Generation](https://github.com/thtruong0410/isaaclab_data_generation)** — IsaacLab workspace for door/drawer teleop demo collection and MimicGen HDF5 data generation.
+- 🏷️ **ALM** *(internal @ VinRobotics)* — self-hosted auto-label → review → train → evaluate platform for robot perception. SAM 3 auto-labelling **1.9× faster** (TensorRT FP16 on Triton); obstacle segmentation **0.951 mask mAP50**.
+- 🚗 **Ensemble Vehicle Detection** — YOLOv8 + YOLOv10 + Co-DETR weighted ensemble, 25k+ images. **Top 6/100+**, SoICT Hackathon 2024.
+- 🎬 **Multimodal Video Retrieval** — CLIP + FAISS search with Vietnamese OCR (DBNet + VietOCR), YOLOv8 and Whisper ([AIC backend](https://github.com/thtruong0410/AIC_Backend)).
 
 ### 🧰 Tech stack
 
